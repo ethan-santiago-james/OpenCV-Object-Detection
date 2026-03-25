@@ -1,0 +1,14 @@
+{
+  "version": "0.2.1",
+  "defaults": {},
+  "configurations": [
+    {
+      "args": ["bookTest.mp4", "thirdEd.jpg", "fourthEd.jpg", "0.8", "0.3", "4"],
+      "type": "default",
+      "project": "CMakeLists.txt",
+      "projectTarget": "objectReplacement.exe",
+      "name": "objectReplacement.exe",
+      "currentDir": "${workspaceRoot}"
+    }
+  ]
+}
